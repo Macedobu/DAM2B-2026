@@ -26,7 +26,7 @@ data class Contacte(
             .uppercase() // Ho passem a majuscules
 
     // Adreça completa
-    val adreçaCompleta: String
+    val adrecaCompleta: String
         get() = listOf(carrer, ciutat, codiPostal) // Creem una llista amb els 3 camps
             .map { it.trim() } // Netejem espais
             .filter { it.isNotBlank() } // Filtrem elements buits o amb espais
