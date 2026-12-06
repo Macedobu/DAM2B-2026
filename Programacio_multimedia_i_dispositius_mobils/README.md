@@ -10,8 +10,8 @@
 
 ## Índex RA
 
-| RA | Pràctiques |
+| RA | Títol |
 | :--- | :--- |
-| RA1 | [Conversor](./RA1/Pt1/projecte-base) |
+| RA1 | [Desenvolupament d'aplicacions](./RA1) |
 
 ---
