@@ -1,4 +1,4 @@
-# RA1 - Connectors i BBD relacionals
+# RA2 - Connectors i BBD relacionals
 
 [← Tornar enrere](../README.md)
 

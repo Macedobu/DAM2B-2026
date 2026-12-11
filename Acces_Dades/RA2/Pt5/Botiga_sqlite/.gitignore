@@ -1,0 +1,31 @@
+# Carpeta de compilació i fitxers binaris
+out/
+*.class
+*.log
+hs_err_pid*
+replay_pid*
+
+# Base de dades SQLite local (es genera automàticament en executar)
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Embalatges (sense ignorar *.jar perquè es pugi lib/sqlite-jdbc.jar)
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Configuració local d'editors (VS Code / NetBeans)
+.vscode/
+**/nbproject/private/
+build/
+
+# Sistemes Operatius
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+*~
